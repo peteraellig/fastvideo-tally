@@ -1,4 +1,4 @@
-# FastVideo Tally
+# FastVideo Tally 0.1.12 (Win) / 0.1.11.5 (mac)
 
 FastVideo Tally sends program and preview signals from the control room to camera displays and phones over the internet. It supports up to 16 cameras. The Windows and macOS apps and the tally server are free to use.
 
