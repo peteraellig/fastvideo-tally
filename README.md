@@ -1,4 +1,4 @@
-# FastVideo Tally 0.1.16 (Win) / 0.1.11.5 (mac)
+# FastVideo Tally 0.1.16 (Win) / 0.1.16 (mac)
 
 FastVideo Tally sends program and preview signals from the control room to camera displays and phones over the internet. It supports up to 16 cameras. The Windows and macOS apps and the tally server are free to use.
 
@@ -7,7 +7,7 @@ FastVideo Tally sends program and preview signals from the control room to camer
 ## Downloads
 
 - [Windows setup (.exe)](https://github.com/peteraellig/fastvideo-tally/releases/download/v0.1.16/FastVideo-Tally-Setup-0.1.16.exe)
-- [Mac disk image (.dmg)](https://github.com/peteraellig/fastvideo-tally/releases/download/v0.1.11.5-macos/FastVideo-Tally-0.1.11.5-macOS.dmg)
+- [Mac disk image (.dmg)](https://github.com/peteraellig/fastvideo-tally/releases/download/v0.1.16-macos/FastVideo-Tally-0.1.16-macOS.dmg)
 
 Windows and macOS have separate update feeds. The version numbers may differ.
 
